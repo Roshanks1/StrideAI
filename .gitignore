@@ -1,0 +1,20 @@
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Generated outputs
+cv/output_videos/
+cv/landmark_data/
+
+# Large/raw input videos
+cv/input_videos/
